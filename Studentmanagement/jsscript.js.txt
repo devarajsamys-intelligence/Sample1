@@ -1,0 +1,27 @@
+
+function showMessage() {
+
+    document.getElementById("message").innerHTML =
+        "Welcome! Your Student Management Project is Working.";
+
+}
+
+function addStudent() {
+
+    let name = document.getElementById("studentName").value;
+
+    let dept = document.getElementById("department").value;
+
+    if (name === "" || dept === "") {
+
+        alert("Please enter all student details!");
+
+    } else {
+
+        document.getElementById("studentInfo").innerHTML =
+            "Student Name: " + name +
+            "<br>Department: " + dept;
+
+    }
+
+}
