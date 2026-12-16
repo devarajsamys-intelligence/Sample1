@@ -2,10 +2,10 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Student Management demo cc6 </title>
+    <title>Student Management demo COMPUTER CENTRE 7 </title>
 </head>
 <body>
-    <h1>Welcome to Student Management SystemAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA</h1>
+    <h1>Welcome to Student Management System</h1>
     <h2>GitHub Practical Project</h2>
     <p>My First GitHub Project</p>
 </body>
